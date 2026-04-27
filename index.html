@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#3f090b">
+    <title>Venkatesh & Sarika - Wedding Invitation</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="Music/Music.mp3" type="audio/mpeg">
+    </audio>
+
+   <div class="door-wrapper" id="doorOverlay">
+
+  <!-- TOP TEXT (center across both doors) -->
+  <div class="door-text-top">
+    <h4 class="nalla title">Nalla's  <br>Wedding Invitation </h4>
+    
+  <!-- <h4 class="couple-names">Venkatesh <br><span>&</span> Sarika</h4> -->
+  </div>
+
+  <!-- LEFT DOOR -->
+  <div class="door door-left">
+    <img src="Images/floral-door.png" alt="">
+  </div>
+
+  <!-- CENTER GANESH -->
+  <div class="door-center-art" id="openBtn">
+    <img src="Images/door-ganesh.png" alt="Enter">
+  </div>
+
+  <!-- RIGHT DOOR -->
+  <div class="door door-right">
+    <img src="Images/floral-door.png" alt="">
+  </div>
+
+  <!-- TAP TEXT -->
+  <h4 class="tap-hint">Tap on Ganesh</h4>
+
+</div>
+
+
+
+
+
+
+    <main class="invitation-app" id="mainContent">
+        <img src="Images/top-toran.png" alt="Toran" class="toran-header">
+        
+        <div class="content-padding">
+            <img src="Images/temple.png" alt="Ganesha" class="ganesha-icon animate-up">
+
+            <h1 class="names-title main-names animate-up">Venkatesh <br><span>&</span><br> Sarika</h1>
+
+<div class="couple-wrapper animate-up">
+  <img src="Images/floral1.png" class="floral-bg" alt="">
+  <img src="Images/couple.png" class="couple-art" alt="Couple">
+</div>
+            <p class="animate-up intro-text">
+                We solicit your gracious presence with family and friends on the auspicious occasion of the marriage of our second son.<br>
+                <strong>Smt. Nalla Lakshmi - Sri. Krishna</strong><br>
+                cordially invite you...
+            </p>
+        </div>
+
+        <div class="banana-leaf-section">
+
+            <div class="event-card animate-up">
+                <img src="Images/banana.png" class="diya-deco diya-left" alt="">
+                <h3 class="event-title">SUMUHURTHAM</h3>
+                <p class="event-detail">On Wednesday, April 29th, 2026</p>
+                <p class="event-detail">10-26 AM</p>
+                <p class="event-detail">"Hastha Nakshatram - Mithuna Lagnam"</p>
+                <img src="Images/banana.png" class="diya-deco diya-right" alt="">
+            </div>
+        </div>
+
+        <div class="content-padding">
+            <div class="event-card animate-up">
+                <img src="Images/banana.png" class="diya-deco diya-left" alt="">
+                <h3 class="event-title">VENUE</h3>
+                <p class="event-detail">BHAVANI FUNCTION HALL</p>
+                <p class="event-detail">Maktha Anantharam (V), Bibinagar (M)</p>
+                <p class="event-detail">Yadadri Bhongir Dist.</p>
+                <p class="event-detail">Lunch Follows</p>
+                <img src="Images/banana.png" class="diya-deco diya-right" alt="">
+            </div>
+
+            <div class="countdown-box animate-up">
+                <p class="countdown-label">Awaiting the Auspicious Day</p>
+                <div class="timer-grid">
+                    <div><span class="timer-val" id="days">00</span><span class="timer-label">Days</span></div>
+                    <div><span class="timer-val" id="hours">00</span><span class="timer-label">Hrs</span></div>
+                    <div><span class="timer-val" id="mins">00</span><span class="timer-label">Min</span></div>
+                    <div><span class="timer-val" id="secs">00</span><span class="timer-label">Sec</span></div>
+                </div>
+            </div>
+            <div class="venue-map-section animate-up">
+                <h3 class="event-title" id="txt-map-title">LOCATION</h3>
+                <div class="map-container">
+            
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.284248001855!2d78.7310389!3d17.3981413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb74622e7db243%3A0x7d29afff938e0775!2sBhavani%20Gardens!5e0!3m2!1sen!2sin!4v1776766237156!5m2!1sen!2sin"  width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/DabLXdCXY2oNuH6b7" target="_blank" class="map-link-btn">Open in Google Maps</a>
+            </div>
+            <footer class="animate-up">
+                <p>With love and regards,<br><strong>Smt. Nalla Lakshmi - Sri. Krishna</strong></p>
+            </footer>
+        </div>
+
+        <img src="Images/bottom-toran.png" alt="Footer" class="toran-footer">
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
