@@ -6,10 +6,23 @@ document.addEventListener("DOMContentLoaded", () => {
   const coupleWrapper = document.querySelector(".couple-wrapper");
   const bgMusic = document.getElementById("bgMusic");
 
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      bgMusic.pause();
+    }
+  });
+  window.addEventListener("blur", () => {
+    bgMusic.pause();
+  });
+
+  window.addEventListener("focus", () => {
+    bgMusic.play().catch(() => {});
+  });
   // --- 1. Handle Door Opening ---
   openBtn.addEventListener("click", () => {
     if (bgMusic) {
-      bgMusic.play().catch((e) => console.log("Audio play blocked"));
+      bgMusic.currentTime = 0;
+      bgMusic.play().catch(() => {});
     }
 
     doorOverlay.classList.add("doors-open");
